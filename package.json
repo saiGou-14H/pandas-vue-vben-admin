@@ -116,6 +116,6 @@
   },
   "dependencies": {
     "flv.js": "^1.6.2",
-    "naive-ui": "^2.41.0"
+    "naive-ui": "^2.41.1"
   }
 }
